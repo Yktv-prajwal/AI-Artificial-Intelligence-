@@ -11,4 +11,4 @@ This repository contains my AI class notes, practicals, and Jupyter Notebooks. I
 - Vanishing Gradient Problem
 
 ### Tools & Technologies
-Python | Jupyter Notebook | TensorFlow | MediaPipe
+Python | Jupyter Notebook | TensorFlow | MediaPipe | Colab
